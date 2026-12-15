@@ -1,0 +1,7 @@
+{
+  "projects": {
+    "default": "freshmart-dev-8dc80",
+    "client": "freshmart-dev-8dc80",
+    "dev": "freshmart-dev-8dc80"
+  }
+}

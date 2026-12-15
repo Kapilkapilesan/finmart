@@ -1,0 +1,56 @@
+{
+  "name": "supermarket-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "engines": {
+    "node": "22"
+  },
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "dev:emulator": "nodemon --exec \"node -r ./scripts/emulator_env.js\" src/server.js",
+    "emulators": "cd .. && firebase emulators:start --only auth,firestore,storage --project tapt-mobileapp-backend --import ./.emulator-data --export-on-exit ./.emulator-data",
+    "seed:emulator": "node scripts/seed_emulator.js",
+    "tunnel": "ngrok http --url=frill-console-capillary.ngrok-free.dev 5000",
+    "dev:cloud": "nodemon --exec \"node -r ./scripts/dev_cloud_env.js\" src/server.js",
+    "seed:dev": "node scripts/seed_emulator.js --dev",
+    "deploy:dev": "firebase deploy --only functions --project dev --config firebase.dev.json",
+    "deploy:storage:dev": "cd .. && firebase deploy --only storage --project dev",
+    "deploy:rules:dev": "cd .. && firebase deploy --only firestore:rules,firestore:indexes --project dev",
+    "serve": "firebase emulators:start --only functions,firestore",
+    "shell": "firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log",
+    "seed": "node scripts/seed_production.js",
+    "seed:production": "node scripts/seed_production.js",
+    "backfill:relationships": "node scripts/backfill_relationship_ids.js",
+    "backup": "node scripts/backup_db.js",
+    "restore": "node scripts/restore_db.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.15.0",
+    "bcryptjs": "^3.0.3",
+    "busboy": "^1.6.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.1",
+    "express": "^5.2.1",
+    "firebase-admin": "^13.8.0",
+    "firebase-functions": "^7.2.5",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.1.1",
+    "node-cron": "^4.2.1",
+    "nodemailer": "^8.0.5",
+    "serverless-http": "^3.2.0",
+    "uuid": "^14.0.0"
+  },
+  "devDependencies": {
+    "firebase-functions-test": "^3.4.1",
+    "nodemon": "^3.1.14"
+  }
+}

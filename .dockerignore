@@ -1,0 +1,23 @@
+# Never bake secrets or local state into the image: configuration comes from environment variables.
+.env
+.env.*
+serviceAccountKey*.json
+google-services.json
+
+node_modules
+npm-debug.log*
+*.log
+.firebase
+.emulator-data
+
+# Local helper and test scripts that the server does not need
+scratch
+dummy.jpg
+test*.js
+test_*.js
+verify_auth.js
+reset_users.js
+list_buckets.js
+fix_storage_cors.js
+migrateStaffStatus.js
+schema.sql

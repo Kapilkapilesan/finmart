@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "982582261840",
+    "project_id": "tapt-mobileapp-backend",
+    "storage_bucket": "tapt-mobileapp-backend.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:982582261840:android:f16bf550829c8f90793955",
+        "android_client_info": {
+          "package_name": "com.tapt.tapt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9-XKmHzEtzzTpdyNtOf-ypKYWBi3qHkg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
